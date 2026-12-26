@@ -1,39 +1,33 @@
-
-<!-- section one -->
-<h1 align="center">Hi  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/>, I'm Samson Ameh</h1>
-<h2 align="center">
-  <img src="https://komarev.com/ghpvc/?username=ameh-samson&color=dc143c&style=for-the-badge" alt="Profile Views" style="height:21px;">
-  Frontend Engineer
-  <a href="https://github.com/ameh-samson">
-    <img src="https://img.shields.io/badge/Portfolio-543DE0?style=for-the-badge&logo=About.me&logoColor=white" alt="Portfolio" style="height:22px;">
-  </a>
-</h2>
-<div align="center">
- <img src="https://media.giphy.com/media/dWesBcTLavkZuG35MI/giphy.gif" width="600" height="300"/>
-</div>
-
-<!-- section one end here -->
-
-<!-- section two start here -->
-
-<h2 align="left">Tech Stack</h2>
-  <p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p> 
-<!-- section two end here -->
-
-<!-- section three start here -->
-  <h2 align="left">Stats</h2>
-  <div align="left">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=ameh-samson&theme=tokyonight&hide_border=false"/><br/>
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ameh-samson&theme=tokyonight&hide_border=false&count_private=true&layout=compact"/><br/>
-  </div>
-
-<!-- section three end here -->
-
-<!-- section fout start here -->
-<h2 align="left">Connect with me:</h2>
-<p align="left">
-  <a href="https://x.com/samson_ameh3" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="samson_ameh3" height="30" width="40" /></a>
-  <a href="https://linkedin.com/in/samsonameh" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="samsonameh" height="30" width="40" /></a>
-  <a href="https://facebook.com/ayobami.olaoluwa.71/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="https://facebook.com/ayobami.olaoluwa.71/" height="30" width="40" /></a>
-  <a href="https://www.instagram.com/samsonameh_/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="https://www.instagram.com/samsonameh_/" height="30" width="40" /></a>
+<p align="center">
+  <img src="./banner.svg" alt="Samson Ameh, frontend engineer in Lagos" width="100%" />
 </p>
+
+I build React interfaces for enterprise products: AI-powered tools with real-time streaming, role-based access control and shared component libraries.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-7733F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://samsonameh.com/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-7733F4?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samsonameh/)
+[![Email](https://img.shields.io/badge/Email-7733F4?style=for-the-badge&logo=gmail&logoColor=white)](mailto:amehsam69@gmail.com)
+
+## Selected work
+
+| Project                                                                              | What it is                                                        |
+| ------------------------------------------------------------------------------------ | ----------------------------------------------------------------- |
+| [**StitchMix**](https://samsonameh.com/projects/stitchmix)                           | Lookbook and custom-order intake for womenswear fashion designers |
+| [**Key Investment**](https://samsonameh.com/projects/key-investment)                 | Multilingual real estate website                                  |
+| [**Princess Dorcas Empowerment Foundation**](https://princessdorcas.com/)            | Website design and build                                          |
+| [**Enterprise Document and AI Assistant Platform**](https://samsonameh.com/projects) | Enterprise AI assistant and approval workflows                    |
+
+## Toolkit
+
+**Frontend**  
+![React](https://img.shields.io/badge/React-040616?style=flat-square&logo=react&logoColor=A287FC) ![Next.js](https://img.shields.io/badge/Next.js-040616?style=flat-square&logo=nextdotjs&logoColor=A287FC) ![TypeScript](https://img.shields.io/badge/TypeScript-040616?style=flat-square&logo=typescript&logoColor=A287FC) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-040616?style=flat-square&logo=tailwindcss&logoColor=A287FC) ![Framer Motion](https://img.shields.io/badge/Framer%20Motion-040616?style=flat-square&logo=framer&logoColor=A287FC)
+
+**State and data**  
+![Redux Toolkit](https://img.shields.io/badge/Redux%20Toolkit-040616?style=flat-square&logo=redux&logoColor=A287FC) ![RTK Query](https://img.shields.io/badge/RTK%20Query-040616?style=flat-square) ![TanStack Query](https://img.shields.io/badge/TanStack%20Query-040616?style=flat-square&logo=reactquery&logoColor=A287FC) ![Zod](https://img.shields.io/badge/Zod-040616?style=flat-square&logo=zod&logoColor=A287FC)
+
+**Backend and tooling**  
+![Node.js](https://img.shields.io/badge/Node.js-040616?style=flat-square&logo=nodedotjs&logoColor=A287FC) ![Express](https://img.shields.io/badge/Express-040616?style=flat-square&logo=express&logoColor=A287FC) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-040616?style=flat-square&logo=postgresql&logoColor=A287FC) ![Vitest](https://img.shields.io/badge/Vitest-040616?style=flat-square&logo=vitest&logoColor=A287FC) ![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-040616?style=flat-square) ![Figma](https://img.shields.io/badge/Figma-040616?style=flat-square&logo=figma&logoColor=A287FC)
+
+## Currently
+
+Getting StitchMix into the hands of real designers, and growing my backend skills with Node.js and PostgreSQL.
