@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="./banner.svg" alt="Samson Ameh, frontend engineer in Lagos" width="100%" />
+  <img src="./banner.svg" alt="Samson Ameh, frontend-leaning full-stack engineer" width="100%" />
 </p>
 
-I build React interfaces for enterprise products: AI-powered tools with real-time streaming, role-based access control and shared component libraries.
+I'm a frontend-leaning full-stack engineer. I build enterprise React applications with real-time AI streaming, role-based access control and Azure AD authentication, and full-stack products with Node.js, PostgreSQL and Drizzle ORM.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-7733F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://samsonameh.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-7733F4?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samsonameh/)
@@ -10,12 +10,12 @@ I build React interfaces for enterprise products: AI-powered tools with real-tim
 
 ## Selected work
 
-| Project                                                                              | What it is                                                        |
-| ------------------------------------------------------------------------------------ | ----------------------------------------------------------------- |
-| [**StitchMix**](https://samsonameh.com/projects/stitchmix)                           | Lookbook and custom-order intake for womenswear fashion designers |
-| [**Key Investment**](https://samsonameh.com/projects/key-investment)                 | Multilingual real estate website                                  |
-| [**Princess Dorcas Empowerment Foundation**](https://princessdorcas.com/)            | Website design and build                                          |
-| [**Enterprise Document and AI Assistant Platform**](https://samsonameh.com/projects) | Enterprise AI assistant and approval workflows                    |
+| Project | What it is |
+| --- | --- |
+| [**StitchMix**](https://getstitchmix.com) | Custom-order intake and lookbook for fashion designers, built solo. Live with one Lagos designer (free pilot) |
+| [**Key Investment**](https://samsonameh.com/projects/key-investment) | Multilingual real estate website |
+| [**Princess Dorcas Empowerment Foundation**](https://princessdorcas.com/) | Website design and build |
+| [**Enterprise Document and AI Assistant Platform**](https://samsonameh.com/projects) | Enterprise AI assistant and approval workflows |
 
 ## Toolkit
 
@@ -29,7 +29,7 @@ I build React interfaces for enterprise products: AI-powered tools with real-tim
 
 **Backend and tooling**
 
-![Node.js](https://img.shields.io/badge/Node.js-040616?style=flat-square&logo=nodedotjs&logoColor=A287FC) ![Express](https://img.shields.io/badge/Express-040616?style=flat-square&logo=express&logoColor=A287FC) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-040616?style=flat-square&logo=postgresql&logoColor=A287FC) ![Vitest](https://img.shields.io/badge/Vitest-040616?style=flat-square&logo=vitest&logoColor=A287FC) ![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-040616?style=flat-square) ![Figma](https://img.shields.io/badge/Figma-040616?style=flat-square&logo=figma&logoColor=A287FC)
+![Node.js](https://img.shields.io/badge/Node.js-040616?style=flat-square&logo=nodedotjs&logoColor=A287FC) ![Express](https://img.shields.io/badge/Express-040616?style=flat-square&logo=express&logoColor=A287FC) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-040616?style=flat-square&logo=postgresql&logoColor=A287FC) ![Drizzle ORM](https://img.shields.io/badge/Drizzle%20ORM-040616?style=flat-square&logo=drizzle&logoColor=A287FC) ![Vitest](https://img.shields.io/badge/Vitest-040616?style=flat-square&logo=vitest&logoColor=A287FC) ![Playwright](https://img.shields.io/badge/Playwright-040616?style=flat-square) ![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-040616?style=flat-square) ![Figma](https://img.shields.io/badge/Figma-040616?style=flat-square&logo=figma&logoColor=A287FC)
 
 ## Currently
 
