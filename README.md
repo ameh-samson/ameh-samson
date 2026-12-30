@@ -1,6 +1,6 @@
-<p align="center">
+<!-- <p align="center">
   <img src="./banner.svg" alt="Samson Ameh, frontend-leaning full-stack engineer in Lagos" width="100%" />
-</p>
+</p> -->
 
 Frontend-leaning full-stack engineer with 3+ years building enterprise React applications — real-time AI streaming, RBAC, Azure AD — and shipping full-stack products with Next.js, Node.js and PostgreSQL.
 
