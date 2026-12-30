@@ -4,7 +4,7 @@
 
 I'm a frontend-leaning full-stack engineer. I build enterprise React applications with real-time AI streaming, role-based access control and Azure AD authentication, and full-stack products with Node.js, PostgreSQL and Drizzle ORM.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-7733F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://samsonameh.com/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-7733F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.samsonameh.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-7733F4?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samsonameh/)
 [![Email](https://img.shields.io/badge/Email-7733F4?style=for-the-badge&logo=gmail&logoColor=white)](mailto:amehsam69@gmail.com)
 
