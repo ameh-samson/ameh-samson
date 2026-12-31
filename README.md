@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="./banner.svg" alt="Samson Ameh, frontend-leaning full-stack engineer" width="100%" />
+  <img src="./banner.svg" alt="Samson Ameh, building production-grade web experiences" width="100%" />
 </p>
 
-I'm a frontend-leaning full-stack engineer. I build enterprise React applications with real-time AI streaming, role-based access control and Azure AD authentication, and full-stack products with Node.js, PostgreSQL and Drizzle ORM.
+I build real-time AI interfaces and enterprise React applications, with streaming chat, source citations, role-based access control and Azure AD authentication. Outside work, I build full-stack products with Next.js, Node.js, PostgreSQL and Drizzle ORM.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-7733F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://samsonameh.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-7733F4?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samsonameh/)
